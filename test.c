@@ -1,4 +1,4 @@
-#include "ledger.c"
+#include "ledger.h"
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -17,7 +17,7 @@ int main()
     memfree(ptr3);
     ptr3[0] = 23;
     ptr1[20] = 34;
-    
+
     report_leaks();
     report_uaf();
     cleanup_all();
